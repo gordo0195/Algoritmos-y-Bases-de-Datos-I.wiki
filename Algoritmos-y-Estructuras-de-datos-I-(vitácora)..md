@@ -1,16 +1,16 @@
 Welcome to the Algoritmos-y-Bases-de-Datos-I wiki!
 
-Instituto Tecnológico de Costa Rica.
+                   Instituto Tecnológico de Costa Rica.
 
-Área de Ingeniería en Computadores.
+                   Área de Ingeniería en Computadores.
 
-CE-1103 Algoritmos y Estructuras de Datos I.
+               CE-1103 Algoritmos y Estructuras de Datos I.
 
-Profesor: Antonio Torres.
+                      Profesor: Antonio Torres.
 
-Alumno: Marco Picado M.
+                       Alumno: Marco Picado M.
 
-Segundo Semestre 2019.
+                       Segundo Semestre 2019.
 
 ### Introducción y Especificaciones: 
 
